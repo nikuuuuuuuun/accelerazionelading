@@ -85,3 +85,16 @@ section#blog:target .reveal {
   opacity: 1;
   transform: none;
 }
+
+/* TEMP (2026-12): oculta "Proyectos destacados" del scroll natural; solo accesible vía #proyectos desde la navbar.
+   Para revertir este cambio, eliminar este bloque completo. */
+section#proyectos {
+  display: none;
+}
+section#proyectos:target {
+  display: block;
+}
+section#proyectos:target .reveal {
+  opacity: 1;
+  transform: none;
+}
